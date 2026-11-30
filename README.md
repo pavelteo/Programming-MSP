@@ -11,3 +11,5 @@
  I am still deciding how much of a focus should I put on the receptor itself, since the visualization is going to focus on comparing the 6 different compounds. I may need to add or modify my query for that, adding the gene, molecular function, image, maybe taxon, would be possible properties for my query. 
 
   The next step in my project would be to explore d3.js in detail, how it works, make at least a roadmap of initial steps for builiding a structure, along with the HTML page in which I did not spend a lot of time on. + Possibly refine my query for the serotonin receptor. 
+
+Final Lab: After writing a piece of code that would not represent flexibility in both changes in the Query (properties and changing receptor/protein type) - which at first was a network d3 visualization, I decided to get rid of the two queries, and refine it, using only one query that allows change to be made without breaking the code. A simple bar chart visualization is added for getting the role, formula, smiles and molecular weight of each molecule that interacts with the serotonin receptor 5-HT2a. 
